@@ -3,7 +3,9 @@
 By default this package will fetch the schemas against the registry on demand, it will fetch the latest version by the schema  `id` 
 ```
 const Settings = {
-  "brokers" : "localhost:9092",
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
   "schema": {
     "registry" : "http://schemaregistry.example.com:8081"
   }
@@ -18,7 +20,9 @@ Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#ini
 It will fetch the latest version of `my.cool.topic` and **only** after being added to the schema pool it will resolve the [init](https://github.com/narcisoguillen/kafka-node-avro#init) promise. 
 ```
 const Settings = {
-  "brokers" : "localhost:9092",
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
   "schema": {
     "registry" : "http://schemaregistry.example.com:8081",
     "topics"   : [{ "name" : "my.cool.topic" }]
@@ -33,7 +37,9 @@ Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#ini
 It will fetch the latest version and **only** after being added to the schema pool it will resolve the [init](https://github.com/narcisoguillen/kafka-node-avro#init) promise. 
 ```
 const Settings = {
-  "brokers" : "localhost:9092",
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
   "schema": {
     "registry" : "http://schemaregistry.example.com:8081",
     "topics"   : [{ "id" : 1 }]
@@ -48,7 +54,9 @@ Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#ini
 It will fetch `my.cool.topic` version `1` and **only** after being added to the schema pool it will resolve the [init](https://github.com/narcisoguillen/kafka-node-avro#init) promise. 
 ```
 const Settings = {
-  "brokers" : "localhost:9092",
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
   "schema": {
     "registry" : "http://schemaregistry.example.com:8081",
     "topics"   : [{
@@ -68,7 +76,9 @@ It will fetch `my.cool.topic` version `1` and **only** after being added to the 
 It will also set on the [send](https://github.com/narcisoguillen/kafka-node-avro#sendmessage) mechanism the `key` of `my.cool.topic` topic to be **message.foo/message.bar**
 ```
 const Settings = {
-  "brokers" : "localhost:9092",
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
   "schema": {
     "registry" : "http://schemaregistry.example.com:8081",
     "topics"   : [{
