@@ -89,17 +89,3 @@ const Settings = {
   }
 };
 ```
----
-# Customized broker set up 
-
-```
-const Settings = {
-  "brokerSettings" : {
-    "kafkaHost" : "localhost:9092",
-    "connectTimeout" : 10000
-  },
-  "schema": {
-    "registry" : "http://schemaregistry.example.com:8081"
-  }
-};
-```
