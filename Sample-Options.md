@@ -24,9 +24,24 @@ const Settings = {
     "endpoints" : {
       "byId"        : 'schemas/ids/{{id}}',
       "allVersions" : 'subjects/{{name}}-value/versions',
-      "byVersio"n   : 'subjects/{{name}}-value/versions/{{version}}'
+      "byVersion"   : 'subjects/{{name}}-value/versions/{{version}}'
     }
+  }
+};
+```
+---
 
+# Specify schema alive endpoint
+```
+const Settings = {
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
+  "schema": {
+    "registry" : "http://schemaregistry.example.com:8081"
+  },
+  "alive" : {
+    "endpoint" : 'subjects'
   }
 };
 ```
