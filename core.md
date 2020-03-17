@@ -7,4 +7,4 @@
 - [Consumer](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Consumer)
 - [Producer](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Producer)
 - [SchemaPool](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.SchemaPool)
-- [Mechanisms]()
+- [Mechanisms](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Mechanisms)
