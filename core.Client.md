@@ -1,4 +1,4 @@
-# `core.Client.connect`
+# `Client.connect`
 function use to create kafka client
 ```javascript
 Client.connect = function(){
