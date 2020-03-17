@@ -3,7 +3,7 @@
 
 - [Settings](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Settings)
 - [Registry](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Registry)
-- [Client]()
+- [Client](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Client)
 - [Consumer]()
 - [Producer]()
 - [SchemaPool]()
