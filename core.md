@@ -6,5 +6,5 @@
 - [Client](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Client)
 - [Consumer](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Consumer)
 - [Producer](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.Producer)
-- [SchemaPool]()
+- [SchemaPool](https://github.com/narcisoguillen/kafka-node-avro/wiki/core.SchemaPool)
 - [Mechanisms]()
