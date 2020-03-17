@@ -13,7 +13,26 @@ const Settings = {
 ```
 ---
 
-# By name 
+# Specify schema endpoints 
+```
+const Settings = {
+  "kafka" : {
+    "kafkaHost" : "localhost:9092"
+  },
+  "schema": {
+    "registry" : "http://schemaregistry.example.com:8081",
+    "endpoints" : {
+      "byId"        : 'schemas/ids/{{id}}',
+      "allVersions" : 'subjects/{{name}}-value/versions',
+      "byVersio"n   : 'subjects/{{name}}-value/versions/{{version}}'
+    }
+
+  }
+};
+```
+---
+
+# Start with schema by name 
 
 Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#init) mechanism by `name`.
 
@@ -30,7 +49,7 @@ const Settings = {
 };
 ```
 ---
-# By id
+# Start with schema by id
 
 Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#init) mechanism by `id`.
 
@@ -47,7 +66,7 @@ const Settings = {
 };
 ```
 ---
-# By name and version 
+# Start with schema by name and version 
 
 Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#init) mechanism by `name` and specific `version`.
 
@@ -67,7 +86,7 @@ const Settings = {
 };
 ```
 ---
-# By name, version and specify the key_fields
+# Start with schema by name, version and specify the key_fields
 
 Fetch Schema on the [init](https://github.com/narcisoguillen/kafka-node-avro#init) mechanism by `name` , a specific `version`, and set the `key_fields`.
 
